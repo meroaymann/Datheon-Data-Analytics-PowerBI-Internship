@@ -362,7 +362,7 @@ The `_Measures` table remains disconnected because it serves as an organizationa
 
 ### Star Schema Data Model
 
-![Star Schema Data Model](screenshots/star_schema.png)
+![Star Schema Data Model](star_schema.png)
 
 ## DAX Measures
 
@@ -499,7 +499,7 @@ The Executive Overview page provides a high-level summary of overall business pe
 
 ### Dashboard Preview
 
-![Executive Overview](screenshots/executive_overview.png)
+![Executive Overview](executive_overview.png)
 
 ### Key Insights
 
@@ -544,7 +544,7 @@ The page focuses on identifying profitable product lines, loss-making subcategor
 
 ### Dashboard Preview
 
-![Product and Profitability Analysis](screenshots/product_profitability.png)
+![Product and Profitability Analysis](product_profitability.png)
 
 ### Category Performance
 
@@ -607,7 +607,7 @@ It enables users to identify high-revenue customers, compare regional performanc
 
 ### Dashboard Preview
 
-![Customer and Regional Analysis](screenshots/customer_regional_analysis.png)
+![Customer and Regional Analysis](customer_regional_analysis.png)
 
 ### Regional Performance
 
